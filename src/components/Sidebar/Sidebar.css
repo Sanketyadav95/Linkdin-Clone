@@ -1,0 +1,172 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar__top {
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.sidebar__cover {
+  height: 54px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px 8px 0 0;
+  position: relative;
+}
+
+.sidebar__cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.sidebar__profile {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.sidebar__profile img {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+}
+
+.sidebar__info {
+  text-align: center;
+  margin-top: 40px;
+  padding: 0 12px;
+}
+
+.sidebar__info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+.sidebar__info p {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.4;
+}
+
+.sidebar__stats {
+  border-top: 1px solid #e6e6e6;
+  padding: 12px 16px;
+  margin-top: 12px;
+}
+
+.sidebar__stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 8px 4px;
+  transition: background 0.2s;
+}
+
+.sidebar__stat:hover {
+  background: #f3f2ef;
+}
+
+.sidebar__stat span:first-child {
+  font-size: 12px;
+  color: #666;
+}
+
+.sidebar__stat-number {
+  font-size: 12px;
+  font-weight: 600;
+  color: #0a66c2;
+}
+
+.sidebar__bottom {
+  border-top: 1px solid #e6e6e6;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sidebar__bottom:hover {
+  background: #f3f2ef;
+}
+
+.sidebar__bottom p {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.sidebar__bottom span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sidebar__bottom i {
+  color: #b8860b;
+}
+
+.sidebar__recent {
+  padding: 12px 16px;
+}
+
+.sidebar__recent-header {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.sidebar__recent-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 4px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.sidebar__recent-item:hover {
+  background: #f3f2ef;
+}
+
+.sidebar__recent-item i {
+  font-size: 12px;
+  color: #666;
+}
+
+.sidebar__recent-item span {
+  font-size: 13px;
+  color: #666;
+  font-weight: 500;
+}
+
+@media (max-width: 1200px) {
+  .sidebar {
+    order: 3;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    order: 1;
+  }
+  
+  .sidebar__top {
+    margin-bottom: 16px;
+  }
+}

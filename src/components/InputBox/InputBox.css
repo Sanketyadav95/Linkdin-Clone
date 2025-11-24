@@ -1,0 +1,271 @@
+.inputBox {
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+.inputBox__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.inputBox__top img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.inputBox__form {
+  display: flex;
+  flex: 1;
+  gap: 12px;
+  align-items: center;
+}
+
+.inputBox__form input {
+  flex: 1;
+  border: 1px solid #e6e6e6;
+  border-radius: 24px;
+  padding: 12px 16px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.inputBox__form input:focus {
+  border-color: #0a66c2;
+}
+
+.inputBox__form input::placeholder {
+  color: #666;
+  font-weight: 500;
+}
+
+.inputBox__form button {
+  background: #0a66c2;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  opacity: 1;
+}
+
+.inputBox__form button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.inputBox__form button:not(:disabled):hover {
+  background: #085db0;
+}
+
+.inputBox__bottom {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 16px;
+}
+
+.inputBox__option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  flex: 1;
+  justify-content: center;
+}
+
+.inputBox__option:hover {
+  background: #f3f2ef;
+}
+
+.inputBox.expanded {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.inputBox__form textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+  background: transparent;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.inputBox__form textarea::placeholder {
+  color: #666;
+}
+
+.inputBox__upload {
+  padding: 16px 20px;
+  border-top: 1px solid #e9e5df;
+}
+
+.upload__area {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 32px;
+  text-align: center;
+  background: #fafafa;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload__area:hover {
+  border-color: #0a66c2;
+  background: #f7f9fc;
+}
+
+.upload__area i {
+  font-size: 32px;
+  color: #666;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.upload__area p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.upload__area span {
+  color: #0a66c2;
+  cursor: pointer;
+}
+
+.upload__area span:hover {
+  text-decoration: underline;
+}
+
+.inputBox__expanded {
+  padding: 16px 20px;
+  border-top: 1px solid #e9e5df;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inputBox__tools {
+  display: flex;
+  gap: 8px;
+}
+
+.tool__button {
+  background: none;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  color: #666;
+  font-size: 16px;
+}
+
+.tool__button:hover {
+  background: #f3f2ef;
+}
+
+.inputBox__actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.cancel__button {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.cancel__button:hover {
+  background: #f3f2ef;
+}
+
+.post__button {
+  background: #0a66c2;
+  color: white;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.post__button:hover {
+  background: #004182;
+}
+
+.post__button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.inputBox__option i {
+  font-size: 16px;
+}
+
+.inputBox__option span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .inputBox__bottom {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .inputBox__option {
+    flex: 0 0 calc(50% - 4px);
+  }
+  
+  .inputBox__option span {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .inputBox__top {
+    padding: 12px;
+  }
+  
+  .inputBox__form input {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+  
+  .inputBox__form button {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+  
+  .inputBox__bottom {
+    padding: 8px 12px;
+  }
+}

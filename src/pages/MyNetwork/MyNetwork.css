@@ -1,0 +1,150 @@
+.mynetwork {
+  padding: 20px 0;
+}
+
+.mynetwork__content {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.network__card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15), 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+.network__card h2, .network__card h3 {
+  margin: 0 0 20px 0;
+  color: rgba(0, 0, 0, 0.9);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.network__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.network__stat {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.network__stat:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.network__stat i {
+  font-size: 20px;
+  color: #666;
+  width: 24px;
+}
+
+.network__stat div {
+  flex: 1;
+}
+
+.network__stat span {
+  display: block;
+  color: rgba(0, 0, 0, 0.9);
+  font-size: 14px;
+}
+
+.network__stat strong {
+  display: block;
+  color: #0a66c2;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.network__suggestion, .network__connection {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e9e5df;
+}
+
+.network__suggestion:last-child, .network__connection:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.network__suggestion img, .network__connection img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.suggestion__info, .connection__info {
+  flex: 1;
+}
+
+.suggestion__info h4, .connection__info h4 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.suggestion__info p, .connection__info p {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.suggestion__info span, .connection__info span {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.connect__btn, .message__btn {
+  background: transparent;
+  border: 1px solid #0a66c2;
+  color: #0a66c2;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.connect__btn:hover, .message__btn:hover {
+  background: #0a66c2;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .mynetwork__content {
+    grid-template-columns: 1fr;
+    padding: 0 12px;
+  }
+  
+  .mynetwork {
+    padding: 10px 0;
+  }
+  
+  .network__suggestion, .network__connection {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .suggestion__info, .connection__info {
+    text-align: center;
+  }
+}

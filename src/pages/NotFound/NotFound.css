@@ -1,0 +1,77 @@
+.notfound {
+  padding: 60px 0;
+  min-height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound__content {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.notfound__card {
+  background: white;
+  border-radius: 8px;
+  padding: 60px 40px;
+  text-align: center;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15), 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+.notfound__card i {
+  font-size: 64px;
+  color: #ffa726;
+  margin-bottom: 24px;
+}
+
+.notfound__card h1 {
+  margin: 0 0 16px 0;
+  color: rgba(0, 0, 0, 0.9);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.notfound__card p {
+  margin: 0 0 32px 0;
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.home__btn {
+  background: #0a66c2;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-block;
+  transition: background-color 0.2s ease;
+}
+
+.home__btn:hover {
+  background: #004182;
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .notfound__content {
+    padding: 0 12px;
+  }
+  
+  .notfound__card {
+    padding: 40px 20px;
+  }
+  
+  .notfound__card i {
+    font-size: 48px;
+  }
+  
+  .notfound__card h1 {
+    font-size: 24px;
+  }
+}
